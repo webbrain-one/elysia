@@ -1,3 +1,5 @@
+
+
 # Elysia Form
 
 基于**Vue3**、**Ant Design of Vue**、**Vite**的可视化设计低代码表单
@@ -94,7 +96,7 @@ const json = ref(demoJson)
 
 ### 开发自定义组件
 
-在 **src/extension** 下有个 github 自定义组件可以参考
+在 **src/extension** 下有个 gitee 自定义组件可以参考
 
 同时还需要在渲染器**builds-render**目录下有对应的渲染组件
 
@@ -103,4 +105,3 @@ const json = ref(demoJson)
 ### 自定义图标
 
 设计器**designer**下的**icons**图标来源于[fontawesome](https://fontawesome.com/icons?d=gallery)免费且开源的图标，你可以从中复制SVG的代码在icons文件夹中新建一个svg文件并粘贴复制的内容，保存后将会自动导入并注册为组件，**组件名称就是文件名（不包含.svg后缀）**
-
